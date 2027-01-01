@@ -8,7 +8,7 @@ require (
 	github.com/kahnwong/cli-base v0.0.0-20260630163537-c7bc0284984a
 	github.com/kahnwong/sqlite-base v0.0.0-20260710035018-7484c4d62e0b
 	github.com/pressly/goose/v3 v3.30.2
-	github.com/rs/zerolog v1.35.1
+	github.com/rs/zerolog v1.36.0
 	github.com/spf13/cobra v1.10.2
 )
 
@@ -29,7 +29,7 @@ require (
 	github.com/jackc/pgx/v5 v5.13.0 // indirect
 	github.com/jackc/puddle/v2 v2.2.4 // indirect
 	github.com/jinzhu/inflection v1.0.0 // indirect
-	github.com/mattn/go-colorable v0.1.14 // indirect
+	github.com/mattn/go-colorable v0.1.16 // indirect
 	github.com/mattn/go-isatty v0.0.24 // indirect
 	github.com/mattn/go-runewidth v0.0.25 // indirect
 	github.com/mattn/go-sqlite3 v1.14.44 // indirect
