@@ -6,7 +6,7 @@ require (
 	github.com/fatih/color v1.19.0
 	github.com/jedib0t/go-pretty/v6 v6.10.0
 	github.com/kahnwong/cli-base v0.0.0-20260630163537-c7bc0284984a
-	github.com/kahnwong/sqlite-base v0.0.0-20260710035018-7484c4d62e0b
+	github.com/kahnwong/sqlite-base v0.0.0-20270101044604-5c36e463612c
 	github.com/pressly/goose/v3 v3.30.2
 	github.com/rs/zerolog v1.35.1
 	github.com/spf13/cobra v1.10.2
@@ -32,7 +32,7 @@ require (
 	github.com/mattn/go-colorable v0.1.14 // indirect
 	github.com/mattn/go-isatty v0.0.24 // indirect
 	github.com/mattn/go-runewidth v0.0.25 // indirect
-	github.com/mattn/go-sqlite3 v1.14.44 // indirect
+	github.com/mattn/go-sqlite3 v1.14.55 // indirect
 	github.com/mfridman/interpolate v0.2.0 // indirect
 	github.com/ncruces/go-sqlite3 v0.39.0 // indirect
 	github.com/ncruces/julianday v1.0.0 // indirect
@@ -43,7 +43,7 @@ require (
 	github.com/pingcap/tidb/pkg/parser v0.0.0-20260418072757-ce92298d1124 // indirect
 	github.com/rivo/uniseg v0.4.7 // indirect
 	github.com/riza-io/grpc-go v0.2.0 // indirect
-	github.com/sethvargo/go-retry v0.4.0 // indirect
+	github.com/sethvargo/go-retry v0.5.0 // indirect
 	github.com/spf13/pflag v1.1.0 // indirect
 	github.com/sqlc-dev/doubleclick v1.1.0 // indirect
 	github.com/sqlc-dev/sqlc v1.32.0 // indirect
